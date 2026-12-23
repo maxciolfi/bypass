@@ -2,11 +2,8 @@
 
 Win 11 schermata iniziale Shift + F10 
 
+start ms-cxh:localonly
+
 Imposta lingua italiana e tastiera italiana crea un account con il nome Max (Amministratore)
 
-```
-curl -L mciolfi.tk/bypass -o nome.cmd
-nome.cmd
-
-```
 
